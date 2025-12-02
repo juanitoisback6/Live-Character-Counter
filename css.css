@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+
+* {
+  font-family: sans-serif;
+  background: rgb(0, 0, 0);
+  font-family: 'Pixelify Sans', sans-serif;
+  color: #f8f8f8;
+}
+
+#title{
+
+  text-align: center;
+}
+
+#tarea{
+border: 2px solid #ffffff;
+border-radius: 10px;
+  resize: none;
+}
+
+#content{
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+#counter{
+
+  text-align: center;
+}
+
+.blinkis{
+
+animation: soft-blink 4s ease-in-out infinite alternate;
+
+}
+
+
+
+@keyframes soft-blink {
+  0% {
+    opacity: 1; /* Completamente visible */
+  }
+  50% {
+    opacity: 0.2; /* Ligeramente visible/desvanecido */
+  }
+  100% {
+    opacity: 1; /* Vuelve a ser visible */
+  }
+}
